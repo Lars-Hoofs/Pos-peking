@@ -6,6 +6,8 @@ export type { StaffCredentials, StaffRepository } from "./interfaces/staffReposi
 export type { TableRepository } from "./interfaces/tableRepository.js";
 export type { TicketRepository } from "./interfaces/ticketRepository.js";
 export { AuthService } from "./services/authService.js";
+export { BillService } from "./services/billService.js";
 export { OrderService, type NewLine } from "./services/orderService.js";
 export { ScryptCodeHasher } from "./services/scryptCodeHasher.js";
 export { TableService, type TableStatus } from "./services/tableService.js";
+export { TicketService } from "./services/ticketService.js";
